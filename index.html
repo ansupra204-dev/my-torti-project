@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/brython@3/brython.min.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/brython@3/brython_stdlib.js"></script>
+    <style>
+        body { text-align: center; font-family: Arial, sans-serif; background-color: #f0f0f0; }
+        canvas { background: white; border: 2px solid #333; border-radius: 8px; margin-top: 20px; }
+    </style>
+</head>
+<body onload="brython()">
+    <h1>🐢 مشروع تورتي المذهل 🐢</h1>
+    <p>انتظر ثانية لتبدأ السلحفاة بالرسم...</p>
+    <div id="turtle-div"></div>
+    <script type="text/python">
+import turtle
+turtle.set_panel("turtle-div")
+t = turtle.Turtle()
+t.speed(3)
+t.shape("turtle")
+t.color("green")
+for _ in range(4):
+    t.forward(100)
+    t.left(90)
+turtle.done()
+    </script>
+</body>
+</html>
